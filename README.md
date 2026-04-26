@@ -1,5 +1,11 @@
 # Road Risk Detection
 
+![Python](https://img.shields.io/badge/Python-3.8%2B-blue?style=flat-square&logo=python)
+![PyTorch](https://img.shields.io/badge/PyTorch-TorchVision-ee4c2c?style=flat-square&logo=pytorch)
+![Computer Vision](https://img.shields.io/badge/Computer%20Vision-Road%20Risk-green?style=flat-square)
+![Jupyter](https://img.shields.io/badge/Notebook-Jupyter-f37626?style=flat-square&logo=jupyter)
+![OpenCV](https://img.shields.io/badge/OpenCV-Image%20%26%20Video-5c3ee8?style=flat-square&logo=opencv)
+
 This repository contains a notebook-based computer vision project for estimating road risk from urban driving scenes. It combines pretrained semantic segmentation and object detection models from `torchvision`, applies a custom risk-scoring function, and exports visual, tabular, video, and GPS-linked outputs.
 
 The current codebase is centered around [ML Project.ipynb](./ML%20Project.ipynb), with generated artifacts already included in the repository.
